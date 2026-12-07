@@ -1,31 +1,28 @@
-<!--- - 👋 Hi, I’m @sfreagin
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
---->
-<!---
-sfreagin/sfreagin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
 # Welcome!
 
-Hello and welcome to my personal GitHub! 
+Hello and welcome to my personal GitHub.
 
-I'm currently exploring:
+I'm Stephen Reagin, in San Jose. I characterize thin films and 2D semiconductors, then write Python and machine-learning tools on the measurements. That is the work I want to keep doing in semiconductors, photonics, and quantum-computing hardware.
 
-- NLP and LLM applications
-  - Check the [arXiv Explorer repo](https://github.com/sfreagin/arXiv_explorer/tree/main) and related [streamlit app](https://arxiv-explorer.streamlit.app)
-  - Expanding on the above work, working towards a potential journal publication on *trends in academic research over time*
-- Machine Learning algorithms and techniques for Graduate School projects
-  -   e.g. regression, classification, clustering, neural nets, Random Forest, Decision Trees, KNeighbors, Keras / Tensorflow
-  -   e.g. gridsearching to tune parameters, dimensionality reduction techniques, time series analyses
-- Structure and mathematics of Executive Compensation practices for publicly-traded companies
-  - Data pulled from SEC.gov filings
-  - Philosophical considerations, governance mechanisms, unintended consequences
-- Quantum computing libraries
-  - e.g. Qiskit, Cirq, pyquil (soon)
+I'm currently working on:
 
-My education background is **Applied Math** and **Physics**, including quantum and statistical mechanics (shout-out to the Boltzmann Brains). I will complete a **Master's Degree in Data Science** in April 2024. I have professional experience in HR and Executive & Equity Compensation roles, marketing research, and the most love for natural and quantitative sciences.
+- **Thin-film characterization**
+  - In 2026 at E Ink I prepared thin-film samples and measured EIS, contact angle, and ATR-FTIR
+  - Rebuilt the EIS sample process, improving sample yield up to +90%, and wrote Python to automate the experiments
+- **MoS₂ optical characterization** (SJSU, 2025–2026)
+  - Operate a Horiba AFM/TERS: software-based calibration, sample exchange, and TERS beam focus, and characterize the same samples with KPFM
+  - Python for spectral fitting, analysis, and visualization of hyperspectral Raman maps
+- **Computational materials**
+  - Course project on strain engineering of silicon's electronic structure: [MATE250-FinalProject](https://github.com/sfreagin/MATE250-FinalProject)
+- **Quantum programming**
+  - Wafer-defect classification with a Qiskit quantum SVC (statevector simulation) compared with a classical SVM: [PHYS250_QuantumMachineLearning](https://github.com/sfreagin/PHYS250_QuantumMachineLearning) ([notebook](https://github.com/sfreagin/PHYS250_QuantumMachineLearning/blob/main/Main_working_files/Main_Notebook.ipynb))
+  - Bloch sphere visualizer: [repo](https://github.com/sfreagin/BlochSphereVisualization) and [Streamlit app](https://bloch-sphere-visualization.streamlit.app)
+  - Coursework and notes: [Quantum-Programming](https://github.com/sfreagin/Quantum-Programming)
 
-Thanks for visiting! Please have a look around.
+My background is **Applied Math** and **Physics**. I completed an **MS in Applied Data Science** at the University of San Diego in May 2024, and I will complete an **MS in Quantum Technology** (Physics and Electrical Engineering) at San Jose State University in May 2027. Along the way I taught Python, SQL, statistics, and machine learning at 4Geeks Academy, and built predictive models in Python and SQL at Thermo Fisher Scientific.
+
+Earlier repos are still here, including [arXiv Explorer](https://github.com/sfreagin/arXiv_explorer) ([app](https://arxiv-explorer.streamlit.app)), [pulsar classification](https://github.com/sfreagin/Pulsar_classification), and [SEC compensation analysis](https://github.com/sfreagin/SEC_testing).
+
+More writing and talks: [stephenreagin.com/portfolio](https://www.stephenreagin.com/portfolio)
+
+Thanks for visiting. Please have a look around.
