@@ -1,10 +1,6 @@
 # Welcome!
 
-Hello and welcome to my personal GitHub.
-
-I'm Stephen Reagin, based in San Jose, CA by way of Houston, TX. I am skilled in computational DFT and Quantum ESPRESSO. I characterize thin films and 2D semiconductors, and I write Python and machine-learning tools on the measurements and the simulations. That is the work I want to keep doing in semiconductors, photonics, and quantum-computing hardware.
-
-I'm currently working on:
+Hello, my name is Stephen Reagin and I am based in San Jose, CA by way of Houston, TX. I'm currently working on:
 
 - **Density functional theory**
   - Quantum ESPRESSO calculations on strained silicon: HSE band gaps, plane-wave cutoff and k-point convergence, and variable-cell relaxation
@@ -22,8 +18,10 @@ I'm currently working on:
 
 My background is **Applied Math** and **Physics**. I completed an **MS in Applied Data Science** at the University of San Diego in May 2024, and I will complete an **MS in Quantum Technology** (Physics and Electrical Engineering) at San Jose State University in May 2027. Along the way I taught Python, SQL, statistics, and machine learning at 4Geeks Academy, and built predictive models in Python and SQL at Thermo Fisher Scientific.
 
+I am skilled in computational DFT and Quantum ESPRESSO. I characterize thin films and 2D semiconductors, and I write Python and machine-learning tools on the measurements and the simulations. That is the work I want to keep doing in semiconductors, photonics, and quantum-computing hardware.
+
 Earlier repos are still here, including [arXiv Explorer](https://github.com/sfreagin/arXiv_explorer) ([app](https://arxiv-explorer.streamlit.app)), [pulsar classification](https://github.com/sfreagin/Pulsar_classification), and [SEC compensation analysis](https://github.com/sfreagin/SEC_testing).
 
 More writing and talks: [stephenreagin.com/portfolio](https://www.stephenreagin.com/portfolio)
 
-Thanks for visiting. Please have a look around.
+Thanks for visiting! Please have a look around.
