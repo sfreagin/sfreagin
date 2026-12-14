@@ -14,6 +14,7 @@ Hello, my name is Stephen Reagin and I am based in San Jose, CA by way of Housto
   - Streamlit apps for the MoS₂ Raman spectra:
       - [bulk and exfoliated, 17 Nov](https://sjsu-ters-2026-11-17.streamlit.app/)
       - [strained flake, polarization series and maps, 20 Nov](https://sjsu-ters-11-20.streamlit.app/)
+      - [TERS and AFM maps taken 02 Dec](https://sjsu-ters-2026-12-02.streamlit.app)
 - **Quantum programming**
   - Wafer-defect classification with a Qiskit quantum SVC (statevector simulation) compared with a classical SVM: [PHYS250_QuantumMachineLearning](https://github.com/sfreagin/PHYS250_QuantumMachineLearning) ([notebook](https://github.com/sfreagin/PHYS250_QuantumMachineLearning/blob/main/Main_working_files/Main_Notebook.ipynb))
   - Bloch sphere visualizer: [repo](https://github.com/sfreagin/BlochSphereVisualization) and [Streamlit app](https://bloch-sphere-visualization.streamlit.app)
